@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clai · links</title>
+<meta name="claude:search" content="Página de links para a bio do Instagram de uma estudante de medicina e criadora de conteúdo. Mostra a foto dela, o cupom de desconto de um cursinho com botão de copiar, links da mentoria e um cartão para marcas com números das redes e acesso ao portfólio. Visual claro em verde, amarelo e creme, no estilo link na bio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --folha:#4E9F45;--broto:#DCEDC8;--tinta:#1F3A23;--amarelo:#F6C945;--manteiga:#FFE9A6;--creme:#FFF9EC;
+  --bg:light-dark(#FFF9EC,#16291A);
+  --ink:light-dark(#1F3A23,#FFF9EC);
+  --soft:light-dark(#4b6650,#cfe3c6);
+  --card:light-dark(#ffffff,#1F3A23);
+  --linha:light-dark(#eef3e6,#2c4a31);
+  --verde-txt:light-dark(#3a7f33,#9fd494);
+  --sombra:0 10px 30px -12px rgba(31,58,35,.25);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+.pag{max-width:520px;margin:0 auto;padding:16px 16px 48px}
+
+/* topo com foto */
+.topo{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:4/5;max-height:62vh;width:100%;background:var(--broto);box-shadow:var(--sombra)}
+.topo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block;filter:brightness(1.05)}
+.topo .arroba{position:absolute;top:14px;left:16px;font-weight:600;font-size:13px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+.brilho{position:absolute;width:34px;height:34px}
+.brilho path{fill:var(--amarelo)}
+.b1{top:16px;right:18px}.b2{top:58px;right:58px;width:20px;height:20px}
+.nome{position:relative;margin:-58px 12px 0;background:var(--creme);color:var(--tinta);border-radius:24px;padding:18px 20px 20px;box-shadow:var(--sombra)}
+.etiqueta{position:absolute;top:-15px;left:20px;background:var(--manteiga);color:var(--tinta);font:500 13px/1 Poppins,sans-serif;letter-spacing:.02em;padding:9px 14px;border-radius:999px}
+h1{margin:8px 0 0;font:500 clamp(32px,9vw,42px)/1.05 Poppins,sans-serif;letter-spacing:-.02em}
+h1 .mao{font-weight:700;color:#3a7f33}
+.sub{margin:10px 0 0;font-size:15px;color:#3d5a42}
+
+/* blocos */
+section{margin-top:22px;background:var(--card);border-radius:28px;padding:20px;box-shadow:var(--sombra)}
+h2{margin:0 0 4px;font:500 21px/1.15 Poppins,sans-serif;letter-spacing:-.01em}
+h2 .mao{font-weight:700;color:var(--verde-txt)}
+.apoio{margin:0 0 14px;font-size:14px;color:var(--soft)}
+.links{display:grid;gap:10px}
+.lk{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:12px 18px;border-radius:18px;background:var(--linha);text-decoration:none;font-weight:500;font-size:15px;transition:transform .2s}
+.lk:hover{transform:translateY(-2px)}
+.lk span:last-child{flex:none;font-size:18px;color:var(--verde-txt)}
+
+/* cupom */
+.cupom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--amarelo);color:var(--tinta);border-radius:20px;padding:14px 14px 14px 18px;margin-bottom:10px}
+.cupom small{display:block;font:600 12px/1.2 Poppins,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.cupom strong{font:600 26px/1.1 Poppins,sans-serif;letter-spacing:.03em;user-select:all}
+.copiar{min-height:46px;min-width:112px;padding:0 20px;border:0;border-radius:999px;background:var(--tinta);color:var(--creme);font:600 15px Poppins,sans-serif;cursor:pointer}
+.copiar:hover{background:#2e5434}
+
+/* marcas */
+.marcas{background:#3a7f33;color:#fff}
+.marcas h2 .mao{color:var(--manteiga)}
+.marcas .apoio{color:#eef7e9}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 16px}
+.num{background:rgba(255,255,255,.14);border-radius:16px;padding:12px 10px}
+.num b{display:block;white-space:nowrap;font:700 clamp(19px,5.6vw,24px)/1.1 Poppins,sans-serif}
+.num span{display:block;font-size:12px;line-height:1.3;margin-top:4px;color:#eef7e9}
+.portf{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:14px 20px;border-radius:999px;background:var(--creme);color:var(--tinta);text-decoration:none;font:500 16px Poppins,sans-serif;transition:transform .2s}
+.portf:hover{transform:translateY(-2px)}
+.mail{margin:14px 0 0;font-size:14px;color:#eef7e9;text-align:center}
+.mail a{font-weight:600;color:#fff}
+.atual{margin:8px 0 0;font-size:12px;color:#e2f0dc;text-align:center}
+
+/* rodapé */
+footer{margin-top:28px;text-align:center}
+.redes{display:flex;justify-content:center;gap:12px}
+.redes a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--card);color:var(--verde-txt);box-shadow:var(--sombra);transition:transform .2s}
+.redes a:hover{transform:translateY(-3px)}
+.redes svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.assin{margin-top:16px;font:500 15px Poppins,sans-serif;color:var(--verde-txt)}
+
+@media (prefers-reduced-motion:no-preference){
+  .pag>*{animation:sobe .6s ease-out both}
+  .pag>*:nth-child(2){animation-delay:.08s}.pag>*:nth-child(3){animation-delay:.16s}
+  .pag>*:nth-child(4){animation-delay:.24s}.pag>*:nth-child(5){animation-delay:.32s}.pag>*:nth-child(6){animation-delay:.4s}
+}
+@keyframes sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="pag">
+
+  <div class="topo">
+    <img src="clai-retrato.jpg" alt="Clai sorrindo, de vestido amarelo, num parque ensolarado">
+    <span class="arroba">@claianeteza</span>
+    <svg class="brilho b1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12C7 11 11 7 12 0Z"/></svg>
+  </div>
+
+  <header class="nome">
+    <span class="etiqueta">seja bem-vindo</span>
+    <h1>eu sou a <span class="mao">clai</span></h1>
+    <p class="sub">estudante de medicina na pucrs, mentora e criadora de conteúdo. compartilho meus estudos, a rotina da faculdade e a vida além dela.</p>
+  </header>
+
+  <section aria-labelledby="t-medcof">
+    <h2 id="t-medcof">meu <span class="mao">cupom</span> medcof</h2>
+    <p class="apoio">use o código na hora da compra.</p>
+    <div class="cupom">
+      <div><small>cupom</small><strong id="codigo">CLAIANE</strong></div>
+      <button type="button" class="copiar" id="copiar">copiar</button>
+    </div>
+    <div class="links">
+      <a class="lk" href="https://www.grupomedcof.com.br/" target="_blank" rel="noopener noreferrer"><span>conhecer a medcof</span><span aria-hidden="true">↗</span></a>
+      <a class="lk" href="https://chat.whatsapp.com/HoYsq8Bv4RcJQbi0dTjz00?s=cl&amp;p=i&amp;mlu=4&amp;ilr=4" target="_blank" rel="noopener noreferrer"><span>grupo exclusivo medcof</span><span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-mentoria">
+    <h2 id="t-mentoria"><span class="mao">mentoria</span> a2x</h2>
+    <p class="apoio">sou mentora de quem está se preparando para medicina.</p>
+    <div class="links">
+      <a class="lk" href="https://www.a2xmed.com.br/" target="_blank" rel="noopener noreferrer"><span>conheça a a2x</span><span aria-hidden="true">↗</span></a>
+      <a class="lk" href="https://wa.me/5551993605420?text=Oii%2C%20vim%20pelo%20link%20da%20bio%2C%20quero%20saber%20mais%20sobre%20a%20mentoria%20A2X%21" target="_blank" rel="noopener noreferrer"><span>seja meu mentorado</span><span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="marcas" aria-labelledby="t-marcas">
+    <h2 id="t-marcas">para <span class="mao">marcas</span></h2>
+    <p class="apoio">vamos levar a tua marca para quem me acompanha?</p>
+    <div class="nums">
+      <div class="num"><b>35,8 mil</b><span>no tiktok</span></div>
+      <div class="num"><b>15,2 mil</b><span>no instagram</span></div>
+      <div class="num"><b>1,6 mi</b><span>curtidas no tiktok</span></div>
+    </div>
+    <a class="portf" href="portfolio.html"><span>ver meu portfólio</span><span aria-hidden="true">→</span></a>
+    <p class="mail">ou escreva para <a href="mailto:claianecontato@gmail.com">claianecontato@gmail.com</a></p>
+    <p class="atual">números de 16/12/2026</p>
+  </section>
+
+  <footer>
+    <nav class="redes" aria-label="redes e contato">
+      <a href="https://www.instagram.com/claianeteza/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.tiktok.com/@claianeteza" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v12a5 5 0 1 1-4-4.9v3a2 2 0 1 0 1 1.9V3h3c.4 3 2 4.5 5 5v3c-2-.2-3.8-1-5-2.2"/></svg></a>
+      <a href="mailto:claianecontato@gmail.com" aria-label="E-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a>
+      <a href="https://wa.me/5551993605420" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5a9 9 0 0 1-13.3 8L3 21l1.5-4.2a9 9 0 1 1 16-5.3Z"/><path d="M8 7c-2 3 3 8 6 9l2-2-3-2-1 1c-1.5-.7-2.3-1.5-3-3l1-1-2-2Z"/></svg></a>
+    </nav>
+    <p class="assin">com carinho, clai</p>
+  </footer>
+
+</div>
+<script>
+{
+  const btn = document.getElementById('copiar');
+  const cod = document.getElementById('codigo');
+  let t;
+  btn.addEventListener('click', async () => {
+    let ok = false;
+    try { await navigator.clipboard.writeText(cod.textContent.trim()); ok = true; } catch (e) {}
+    if (!ok) {
+      try {
+        const r = document.createRange(); r.selectNodeContents(cod);
+        const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+        ok = document.execCommand('copy');
+      } catch (e) {}
+    }
+    btn.textContent = ok ? 'copiado!' : 'selecionado';
+    clearTimeout(t); t = setTimeout(() => { btn.textContent = 'copiar'; }, 2500);
+  });
+}
+</script>
+</body>
+</html>
