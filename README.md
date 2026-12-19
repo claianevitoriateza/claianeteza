@@ -1,2 +1,2 @@
-# claianeteza
+# infos
 Página de links da Clai
